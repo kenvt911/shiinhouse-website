@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f4f2ed">
+<meta name="description" content="蒔映 SHIIN HOUSE｜把日子，住成自己喜歡的樣子。專注住宅全案設計、局部空間規劃、廚具及空間整合。">
+<title>蒔映 SHIIN HOUSE｜把日子，住成自己喜歡的樣子。</title>
+<style>
+:root{--paper:#f4f2ed;--ink:#292923;--muted:#77766f;--line:#d9d6ce;--serif:Georgia,"Times New Roman",serif;--sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans)}a{color:inherit;text-decoration:none}.wrap{width:min(1280px,calc(100% - 72px));margin:auto}
+header{height:94px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand img{display:block;width:112px;height:72px;object-fit:contain;mix-blend-mode:multiply}
+nav{display:flex;gap:36px;font-size:10px;letter-spacing:.19em;color:#55554f}nav a{padding:12px 0}nav a:hover{opacity:.55}.menu{display:none;background:none;border:0;font-size:23px}
+.hero{display:grid;grid-template-columns:.72fr 1.28fr;gap:6%;align-items:center;padding:64px 0 92px;min-height:680px}.eyebrow{font-size:10px;letter-spacing:.27em;color:var(--muted);text-transform:uppercase}
+h1{font-size:clamp(36px,4.3vw,64px);line-height:1.48;letter-spacing:.1em;font-weight:350;margin:25px 0 18px}.hero-copy p{font-size:13px;line-height:2.35;letter-spacing:.08em;color:#68675f;max-width:360px}.signature{font:italic 13px var(--serif);letter-spacing:.14em;color:#77766f;margin-top:42px}
+.hero-photo{height:min(57vw,650px);min-height:470px;overflow:hidden;background:#ddd}.hero-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.section{padding:106px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:46px}.section-title{font-size:27px;font-weight:400;letter-spacing:.13em;margin:12px 0 0}.section-en{font:italic 13px var(--serif);letter-spacing:.12em;color:var(--muted)}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:10%;align-items:start}.intro-lead{font-size:clamp(23px,2.5vw,35px);line-height:1.9;letter-spacing:.08em;font-weight:300;margin:0}.intro-copy{font-size:13px;line-height:2.35;letter-spacing:.06em;color:#68675f;max-width:480px}
+.gallery{display:grid;grid-template-columns:1.1fr .9fr;gap:54px 30px;align-items:start}.work:nth-child(even){margin-top:100px}.work img{width:100%;height:430px;object-fit:cover;display:block}.work:nth-child(even) img{height:350px}.work h3{font-size:15px;font-weight:400;letter-spacing:.13em;margin:17px 0 8px}.work p{font-size:10px;letter-spacing:.1em;color:var(--muted);margin:0}.detail-strip{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:60px}.detail-strip img{width:100%;height:360px;object-fit:cover}
+.services{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}.service{padding:28px 28px 18px 0;border-right:1px solid var(--line)}.service:not(:first-child){padding-left:28px}.service:last-child{border:0}.number{font:italic 13px var(--serif);color:#929087}.service h3{font-size:17px;font-weight:400;letter-spacing:.1em;margin:27px 0 13px}.service p{font-size:12px;line-height:2.15;color:var(--muted);max-width:290px}
+.about{display:grid;grid-template-columns:.85fr 1.15fr;gap:12%;align-items:center}.about img{width:100%;height:420px;object-fit:cover}.about h2{font-size:27px;line-height:1.8;font-weight:400;letter-spacing:.1em;margin:16px 0 22px}.about p{font-size:13px;line-height:2.35;color:#68675f;letter-spacing:.05em}.about-sign{font-size:12px;line-height:2;letter-spacing:.13em;margin-top:30px}
+.contact{background:#e9e6df;text-align:center;padding:100px 0}.contact h2{font-size:clamp(25px,3vw,38px);font-weight:400;letter-spacing:.13em;margin:20px 0}.contact p{font-size:12px;color:#77766f;line-height:2;letter-spacing:.08em}.links{display:flex;justify-content:center;gap:32px;flex-wrap:wrap;margin-top:34px}.links a{font-size:10px;letter-spacing:.16em;border-bottom:1px solid #aaa79e;padding-bottom:8px}.links a:hover{opacity:.55}
+footer{padding:27px 0;display:flex;justify-content:space-between;gap:20px;color:#89877e;font-size:9px;letter-spacing:.12em}
+@media(max-width:800px){.wrap{width:calc(100% - 40px)}header{height:78px}.brand img{width:90px;height:62px}nav{display:none;position:absolute;z-index:4;top:78px;left:0;right:0;background:var(--paper);padding:20px 24px 25px;flex-direction:column;gap:8px;border-bottom:1px solid var(--line)}nav.open{display:flex}.menu{display:block}.hero{grid-template-columns:1fr;padding:52px 0 65px;gap:32px;min-height:0}.hero-photo{height:70vw;min-height:300px}.section{padding:75px 0}.section-head{margin-bottom:30px}.intro,.about{grid-template-columns:1fr;gap:23px}.gallery{grid-template-columns:1fr;gap:36px}.work:nth-child(even){margin-top:0}.work img,.work:nth-child(even) img{height:68vw;min-height:260px}.detail-strip{gap:12px;margin-top:35px}.detail-strip img{height:48vw}.services{grid-template-columns:1fr}.service,.service:not(:first-child){padding:24px 0;border-right:0;border-bottom:1px solid var(--line)}.service h3{margin:14px 0 8px}.about img{height:65vw}.contact{padding:76px 0}footer{flex-direction:column}}
+
+/* PROJECT CASE */
+.gallery {
+  display: block;
+}
+
+.project-case {
+  border: 0;
+}
+
+.project-cover {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 5%;
+  cursor: pointer;
+  list-style: none;
+}
+
+.project-cover::-webkit-details-marker {
+  display: none;
+}
+
+.project-cover img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.project-cover-info h3 {
+  font-size: clamp(24px, 3vw, 38px);
+  font-weight: 400;
+  margin: 18px 0;
+}
+
+.project-cover-info p {
+  color: var(--muted);
+  line-height: 2;
+  font-size: 13px;
+}
+
+.project-open {
+  display: inline-block;
+  margin-top: 28px;
+  font-size: 10px;
+  letter-spacing: .18em;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 8px;
+}
+
+.project-detail {
+  padding-top: 90px;
+}
+
+.project-detail-heading {
+  max-width: 600px;
+  margin-bottom: 55px;
+}
+
+.project-detail-heading h2 {
+  font-size: 38px;
+  font-weight: 400;
+}
+
+.project-detail-heading p {
+  color: var(--muted);
+  line-height: 2;
+}
+
+.project-gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px 30px;
+}
+
+.project-gallery figure {
+  margin: 0;
+}
+
+.project-gallery img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.project-gallery figcaption {
+  font-size: 12px;
+  letter-spacing: .08em;
+  color: var(--muted);
+  padding-top: 14px;
+}
+
+.project-close {
+  margin-top: 65px;
+  padding: 14px 28px;
+  background: transparent;
+  border: 1px solid var(--line);
+  cursor: pointer;
+  letter-spacing: .15em;
+  font-size: 10px;
+}
+
+@media (max-width: 800px) {
+  .project-cover {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .project-gallery {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .project-detail {
+    padding-top: 55px;
+  }
+}
+
+
+/* Refined single-project portfolio */
+.project-case { display:block; }
+.project-cover {
+  display:grid;
+  grid-template-columns:minmax(0,1.25fr) minmax(260px,.75fr);
+  align-items:center;
+  gap:clamp(28px,5vw,72px);
+  padding:0;
+  cursor:pointer;
+}
+.project-cover img {
+  display:block;
+  width:100%;
+  aspect-ratio: 1.42 / 1;
+  object-fit:cover;
+  transition: transform .6s ease;
+}
+.project-cover:hover img { transform:scale(1.015); }
+.project-cover-info { padding:24px 0; }
+.project-cover-info h3 {
+  font-size:clamp(25px,3vw,39px);
+  line-height:1.55;
+  font-weight:400;
+  letter-spacing:.08em;
+  margin:18px 0 14px;
+}
+.project-cover-info p {
+  max-width:360px;
+  color:var(--muted);
+  font-size:13px;
+  line-height:2.2;
+  letter-spacing:.04em;
+}
+.project-open {
+  display:inline-block;
+  margin-top:28px;
+  padding-bottom:9px;
+  border-bottom:1px solid var(--line);
+  font-size:10px;
+  letter-spacing:.18em;
+}
+.project-detail {
+  padding:clamp(55px,8vw,100px) 0 12px;
+  animation:projectReveal .45s ease both;
+}
+@keyframes projectReveal {
+  from { opacity:0; transform:translateY(12px); }
+  to { opacity:1; transform:translateY(0); }
+}
+.project-detail-heading { max-width:650px; margin:0 0 48px; }
+.project-detail-heading h2 {
+  font-size:clamp(29px,3.2vw,42px);
+  font-weight:400;
+  letter-spacing:.1em;
+  margin:16px 0;
+}
+.project-detail-heading p {
+  color:var(--muted);
+  font-size:13px;
+  line-height:2.2;
+  letter-spacing:.04em;
+}
+.project-gallery {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:48px 28px;
+}
+.project-gallery figure { margin:0; min-width:0; }
+.project-gallery img {
+  display:block;
+  width:100%;
+  aspect-ratio: 1.28 / 1;
+  object-fit:cover;
+}
+.project-gallery figure:nth-child(3n) { grid-column:1 / -1; }
+.project-gallery figure:nth-child(3n) img { aspect-ratio:1.9 / 1; }
+.project-gallery figcaption {
+  padding-top:13px;
+  color:var(--muted);
+  font-size:11px;
+  letter-spacing:.1em;
+}
+.project-close {
+  margin-top:55px;
+  padding:13px 24px;
+  background:transparent;
+  color:var(--ink);
+  border:1px solid var(--line);
+  font:inherit;
+  font-size:10px;
+  letter-spacing:.17em;
+  cursor:pointer;
+  transition:background .2s ease;
+}
+.project-close:hover { background:#e9e6df; }
+.project-cover:focus-visible, .project-close:focus-visible {
+  outline:2px solid var(--muted);
+  outline-offset:5px;
+}
+@media(max-width:800px) {
+  .project-cover { grid-template-columns:1fr; gap:18px; }
+  .project-cover-info { padding:0; }
+  .project-gallery { grid-template-columns:1fr; gap:30px; }
+  .project-gallery figure:nth-child(3n) { grid-column:auto; }
+  .project-gallery figure:nth-child(3n) img,
+  .project-gallery img { aspect-ratio:1.25 / 1; }
+  .project-detail { padding-top:58px; }
+}
+
+</style></head><body>
+<header class="wrap"><a class="brand" href="#home" aria-label="蒔映 SHIIN HOUSE"><img src="assets/shi-in-house-logo.jpg" alt="蒔映 SHIIN HOUSE 官方品牌標誌"></a>
+<nav id="nav"><a href="#projects">PROJECTS</a><a href="#about">ABOUT</a><a href="#services">SERVICES</a><a href="#contact">CONTACT</a></nav><button class="menu" id="menu" aria-label="開啟選單">☰</button></header>
+<main>
+<section class="wrap hero" id="home"><div class="hero-copy"><div class="eyebrow">Interior Design Studio · Taiwan</div><h1>把日子，<br>住成自己<br>喜歡的樣子。</h1><p>從生活出發，梳理空間的尺度、材質與光線。讓設計回到日常，讓每個細節都有它存在的理由。</p><div class="signature">SHIIN HOUSE — A space to call your own.</div></div><div class="hero-photo"><img src="assets/project-1.webp" alt="蒔映住宅作品，深木色玄關與通往客廳的視角"></div></section>
+<section class="section"><div class="wrap intro"><div><div class="eyebrow">Design Philosophy</div><p class="intro-lead">好的設計，<br>不只是看起來好看，<br>而是讓生活變得更自在。</p></div><div class="intro-copy"><p>蒔映相信，家的樣子應該回應居住者真正的生活。從動線、收納到材質選擇，透過細緻的整合與取捨，讓空間保有清晰，也留下生活的餘裕。</p><p>不追逐短暫的風格，而是尋找適合每個人的日常比例。</p></div></div></section>
+<section class="section" id="projects"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Selected Works</div><h2 class="section-title">精選作品</h2></div><div class="section-en">Spaces shaped around life.</div></div>
+
+<div class="gallery">
+
+  <details class="project-case">
+
+    <summary class="project-cover">
+      <img src="assets/project-3.webp"
+           alt="映木之間・客廳空間">
+
+      <div class="project-cover-info">
+        <div class="eyebrow">RESIDENTIAL · COMPLETE DESIGN</div>
+        <h3>映木之間｜現代簡約住宅</h3>
+        <p>從日常出發，讓材質、光線與生活自然融合。</p>
+        <span class="project-open">EXPLORE PROJECT ↗</span>
+      </div>
+    </summary>
+
+    <div class="project-detail">
+
+      <div class="project-detail-heading">
+        <div class="eyebrow">SELECTED PROJECT</div>
+        <h2>映木之間</h2>
+        <p>以溫潤木質、石材與柔和光線，構築舒適而有層次的居家生活。</p>
+      </div>
+
+      <div class="project-gallery">
+
+        <figure>
+          <img src="assets/project-1.webp" alt="玄關與入室端景">
+          <figcaption>玄關｜入室端景</figcaption>
+        </figure>
+
+        <figure>
+          <img src="assets/project-2.webp" alt="玄關材質細節">
+          <figcaption>玄關｜材質細節</figcaption>
+        </figure>
+
+        <figure>
+          <img src="assets/project-3.webp" alt="客廳空間">
+          <figcaption>客廳｜公領域規劃</figcaption>
+        </figure>
+
+        <figure>
+          <img src="assets/project-4.webp" alt="餐廚空間">
+          <figcaption>餐廚｜中島與餐廚整合</figcaption>
+        </figure>
+
+        <figure>
+          <img src="assets/project-5.webp" alt="主臥空間">
+          <figcaption>主臥｜睡眠與更衣空間</figcaption>
+        </figure>
+
+        <figure>
+          <img src="assets/project-6.webp" alt="臥室空間">
+          <figcaption>臥室｜收納與生活細節</figcaption>
+        </figure>
+
+      </div>
+
+      <button class="project-close"
+              onclick="this.closest('details').open=false">
+        CLOSE PROJECT ↑
+      </button>
+
+    </div>
+
+  </details>
+
+  <details class="project-case">
+    <summary class="project-cover">
+      <img src="assets/guangyu-01.webp" alt="光隅・日常・作品主視覺">
+      <div class="project-cover-info">
+        <div class="eyebrow">RESIDENTIAL · COMPLETE DESIGN</div>
+        <h3>光隅・日常｜現代簡約住宅</h3>
+        <p>以柔和光線、溫潤木質與米灰色調，描繪自在而安定的居家日常。</p>
+        <span class="project-open">EXPLORE PROJECT ↗</span>
+      </div>
+    </summary>
+    <div class="project-detail">
+      <div class="project-detail-heading">
+        <div class="eyebrow">SELECTED PROJECT</div>
+        <h2>光隅・日常</h2>
+        <p>以柔和光線、溫潤木質與米灰色調，描繪自在而安定的居家日常。</p>
+      </div>
+      <div class="project-gallery">
+        <figure>
+          <img src="assets/guangyu-01.webp" alt="柔和採光下的客廳">
+          <figcaption>客廳｜自然光與生活尺度</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/guangyu-02.webp" alt="木質玄關走廊">
+          <figcaption>玄關｜木質端景</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/guangyu-03.webp" alt="現代餐廚空間">
+          <figcaption>餐廚｜日常餐敘空間</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/guangyu-04.webp" alt="米灰色臥室">
+          <figcaption>主臥｜米灰色調</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/guangyu-05.webp" alt="暖色調臥室">
+          <figcaption>臥室｜溫潤材質</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/guangyu-06.webp" alt="床頭細節">
+          <figcaption>臥室｜床頭與燈光細節</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/guangyu-07.webp" alt="米灰色衛浴">
+          <figcaption>衛浴｜簡潔機能規劃</figcaption>
+        </figure>
+      </div>
+      <button class="project-close" onclick="this.closest('details').open=false">CLOSE PROJECT ↑</button>
+    </div>
+  </details>
+
+  <details class="project-case">
+    <summary class="project-cover">
+      <img src="assets/shiguang-01.webp" alt="拾光而居・作品主視覺">
+      <div class="project-cover-info">
+        <div class="eyebrow">RESIDENTIAL · COMPLETE DESIGN</div>
+        <h3>拾光而居｜現代簡約住宅</h3>
+        <p>讓光線落在日常之中，以木質、弧形與細膩收納，勾勒舒適的生活風景。</p>
+        <span class="project-open">EXPLORE PROJECT ↗</span>
+      </div>
+    </summary>
+    <div class="project-detail">
+      <div class="project-detail-heading">
+        <div class="eyebrow">SELECTED PROJECT</div>
+        <h2>拾光而居</h2>
+        <p>讓光線落在日常之中，以木質、弧形與細膩收納，勾勒舒適的生活風景。</p>
+      </div>
+      <div class="project-gallery">
+        <figure>
+          <img src="assets/shiguang-01.webp" alt="客廳空間">
+          <figcaption>客廳｜公領域與木質層次</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/shiguang-02.webp" alt="木格柵與弧形細節">
+          <figcaption>客廳｜木作與弧形語彙</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/shiguang-03.webp" alt="書房與工作桌">
+          <figcaption>書房｜閱讀與工作角落</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/shiguang-04.webp" alt="書桌細節">
+          <figcaption>書房｜材質與光影細節</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/shiguang-05.webp" alt="餐廚與中島空間">
+          <figcaption>餐廚｜中島與日常料理</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/shiguang-06.webp" alt="主臥空間">
+          <figcaption>主臥｜溫潤木質調</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/shiguang-07.webp" alt="次臥空間">
+          <figcaption>次臥｜收納與成長生活</figcaption>
+        </figure>
+      </div>
+      <button class="project-close" onclick="this.closest('details').open=false">CLOSE PROJECT ↑</button>
+    </div>
+  </details>
+
+</div></div></section>
+<section class="section" id="services"><div class="wrap"><div class="section-head"><div><div class="eyebrow">What We Do</div><h2 class="section-title">設計服務</h2></div><div class="section-en">Thoughtful planning, from start to finish.</div></div><div class="services">
+<article class="service"><div class="number">01 /</div><h3>住宅全案設計</h3><p>從需求訪談、格局規劃到材質整合，建立符合生活習慣的完整居住提案。</p></article>
+<article class="service"><div class="number">02 /</div><h3>局部空間規劃</h3><p>針對特定空間與生活痛點提出改善方向，讓有限的調整也能帶來實際改變。</p></article>
+<article class="service"><div class="number">03 /</div><h3>廚具及空間整合</h3><p>整合廚具、收納、設備與周邊動線，兼顧使用效率與整體視覺。</p></article></div></div></section>
+<section class="section" id="about"><div class="wrap about"><img src="assets/project-2.webp" alt="蒔映住宅作品的材質與收納細節"><div><div class="eyebrow">About SHIIN HOUSE</div><h2>讓設計回到生活，<br>讓空間承接日常。</h2><p>蒔映 SHIIN HOUSE 由設計師 AUREN｜陳敬哲創立。累積多年住宅空間設計經驗，專注於居住需求、空間尺度與材質細節的整合。</p><p>我們相信，空間不需要過度表現；真正適合的設計，是住進去之後，依然感到自在。</p><div class="about-sign">AUREN｜陳敬哲<br>Founder / Interior Designer</div></div></div></section>
+<section class="contact" id="contact"><div class="eyebrow">Start a Conversation</div><h2>一起，整理理想生活的模樣。</h2><p>如果你正在規劃新的居所，歡迎與我們聊聊你的想法。</p><div class="links"><a href="https://line.me/R/ti/p/@789osaks" target="_blank" rel="noopener">LINE OFFICIAL</a><a href="https://www.instagram.com/shiin.house/" target="_blank" rel="noopener">INSTAGRAM</a><a href="https://www.facebook.com/profile.php?id=61590221280579" target="_blank" rel="noopener">FACEBOOK</a></div><p style="margin-top:28px">服務地區｜台灣中部</p></section>
+</main><footer class="wrap"><div>蒔映 SHIIN HOUSE｜把日子，住成自己喜歡的樣子。</div><div>© <span id="year"></span> SHIIN HOUSE. ALL RIGHTS RESERVED.</div></footer>
+<script>const btn=document.getElementById('menu'),nav=document.getElementById('nav');btn.addEventListener('click',()=>nav.classList.toggle('open'));nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
